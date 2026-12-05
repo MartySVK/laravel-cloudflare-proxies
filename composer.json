@@ -1,0 +1,52 @@
+{
+    "name": "martysvk/laravel-cloudflare-proxies",
+    "description": "Trust only Cloudflare proxies in Laravel, with a bundled IP list that is kept up to date from the Cloudflare API",
+    "keywords": [
+        "laravel",
+        "cloudflare",
+        "trusted proxies",
+        "ip",
+        "proxy"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "MartySVK"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7.8",
+        "illuminate/console": "^11.0|^12.0|^13.0",
+        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^11.5|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MartySVK\\CloudflareProxies\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MartySVK\\CloudflareProxies\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "MartySVK\\CloudflareProxies\\CloudflareProxiesServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
