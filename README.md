@@ -32,6 +32,12 @@ Schedule the update in `routes/console.php`:
 Schedule::command('cloudflare-proxies:update')->weekly();
 ```
 
+The updated list is stored in `storage/framework/cloudflare_proxies.json`. It is created on the server and should not be committed, so add it to `storage/framework/.gitignore`:
+
+```
+cloudflare_proxies.json
+```
+
 ## Notification about changes
 
 When the list of IP ranges changes, the `MartySVK\CloudflareProxies\Events\CloudflareProxiesUpdated` event is dispatched. It contains the `old` and `new` lists and the `added()` and `removed()` helpers.
